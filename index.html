@@ -438,6 +438,12 @@ h3,h4{letter-spacing:-.015em;font-weight:650}
 .game-card{border-radius:14px;background:rgba(247,246,240,.08)}
 .meters i::after{background:var(--saffron)}
 
+.glist{list-style:none;margin:10px 0 22px;padding:0;display:grid;gap:12px}
+.glist li{display:grid;grid-template-columns:48px 1fr;column-gap:14px;align-items:center;background:rgba(247,246,240,.08);border-radius:14px;padding:12px 14px}
+.glist .gi{grid-row:span 2;width:48px;height:48px;border-radius:12px;background:var(--saffron);display:grid;place-items:center}
+.glist svg{width:26px;height:26px;fill:none;stroke:var(--indigo);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.glist b{font-family:var(--display);font-weight:650;color:var(--on-dark);font-size:19px;line-height:1.15}
+.glist li > span:last-child{font-size:16px;color:var(--on-dark-2);line-height:1.3}
 /* credentials */
 .cred-grid h3{border-bottom:3px solid var(--saffron)}
 .more summary{color:var(--moss);font-family:var(--display)}
@@ -497,7 +503,7 @@ label{font-family:var(--display);font-size:15px}
     <div class="hero-copy">
       <p class="hero-who"><b>Nafeesat Rabiu-Adebayo, PhD.</b> Political economist and development strategist. Aid, trade, and food systems.</p>
       <h1>Development that reaches <span class="quiet">the people it was meant for.</span></h1>
-      <p class="hero-sub">I help governments, funders, and the organizations that deliver their work find out whether policies and programs are working, why, and what to change, so the gains reach households instead of disappearing along the way.</p>
+      <p class="hero-sub">I help governments, funders, and the organizations that deliver their work find out whether policies and programs are working, why, and what to change.</p>
       <div class="hero-actions">
         <a class="btn btn-gold" href="#contact">Start a conversation</a>
         <a class="btn btn-line" href="#services">See how I work</a>
@@ -538,8 +544,8 @@ label{font-family:var(--display);font-size:15px}
         <p class="kicker">The problem I work on</p>
         <h2>The last mile</h2>
         <p class="mile-lead">Too many policies and programs are designed far from the people they serve, and they discover too late that the plan never fit real life.</p>
-        <p>Poverty persists in the distance between what institutions intend and what actually reaches households. Aid is pledged, policies are passed, and programs are launched, yet the gains thin out along the way, absorbed by weak institutions, informal costs, and plans that never fit local reality. I have seen that distance from many sides, as an extension officer in rural Nigeria, on a national fertilizer program, in a technology partnership built to close the gap, and as the evaluator of aid designed to bridge it.</p>
-        <p>My doctoral research named one version of the problem. Aid can lift a country's exports while quietly raising the cost of trading, so the gains register at the institution and are absorbed before they reach the people who grew the goods.</p>
+        <p>I have seen that distance from many sides, as an extension officer, on a national fertilizer program, in a technology partnership, and as an evaluator of aid.</p>
+        
       </div>
       <aside class="corridor" aria-label="The corridor my doctoral research followed">
         <h3>The corridor I followed</h3>
@@ -552,10 +558,10 @@ label{font-family:var(--display);font-size:15px}
     <div class="breaks">
       <h3>Four places a policy or program breaks on the way down</h3>
       <div class="break-row">
-        <div class="break"><h4>Design</h4><p>Was the plan built for the place it lands in? A model copied from elsewhere often meets institutions and incentives it never anticipated.</p></div>
-        <div class="break"><h4>Delivery</h4><p>Who carries it the final stretch, and through which agencies and hands? This is where delivery plans quietly stop being true.</p></div>
-        <div class="break"><h4>Cost</h4><p>Who captures the value along the way, and which costs were created by policy, rent-seeking, or informal payments?</p></div>
-        <div class="break"><h4>Capability</h4><p>Are people and institutions equipped to use it when it lands? Resources without capability become a cost households carry alone.</p></div>
+        <div class="break"><h4>Design</h4><p>Was the plan built for the place it lands in?</p></div>
+        <div class="break"><h4>Delivery</h4><p>Who carries it the final stretch?</p></div>
+        <div class="break"><h4>Cost</h4><p>Who captures the value along the way?</p></div>
+        <div class="break"><h4>Capability</h4><p>Can people use it when it arrives?</p></div>
       </div>
     </div>
   </div>
@@ -566,13 +572,12 @@ label{font-family:var(--display);font-size:15px}
     <div class="sec-head">
       <p class="kicker">Services</p>
       <h2>Three ways to bring me in</h2>
-      <p>For governments and public agencies, foundations, development banks, multilateral organizations, think tanks, NGOs, and consulting firms. Each engagement is scoped to the question, then agreed in writing before work begins.</p>
+      <p>For governments, funders, multilaterals, think tanks, NGOs, and consulting firms.</p>
     </div>
     <div class="svc-grid">
       <article class="svc" style="grid-column:1/-1">
         <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l3-4 3 2 5-6"/></svg></div>
         <h3>Policy and program evaluation</h3>
-        <p class="for">For funders, governments, and implementers who need credible evidence of what is working.</p>
         <p>Find out what a policy or program is actually delivering, where implementation falls short, and what needs to change, with evidence that holds up to scrutiny.</p>
         <details><summary>What this includes</summary><ul>
           <li>Process and implementation evaluations</li><li>Theory of change and results frameworks</li><li>Monitoring, evaluation and learning frameworks and indicators</li><li>Mixed-methods design, combining interviews, surveys, and trade or administrative data</li><li>Learning reports with practical recommendations</li></ul></details>
@@ -581,7 +586,6 @@ label{font-family:var(--display);font-size:15px}
       <article class="svc">
         <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h4a4 4 0 0 0 4-4V8"/><path d="M14 10l2-2 2 2"/></svg></div>
         <h3>Political economy and policy analysis</h3>
-        <p class="for">For governments, foundations, and multilaterals making decisions on aid, trade, and development policy.</p>
         <p>Understand the institutions, incentives, and interests that decide whether a policy works, and get options that fit the context.</p>
         <details><summary>What this includes</summary><ul>
           <li>Political economy and institutional diagnostics</li><li>Aid effectiveness and donor strategy reviews</li><li>Trade, market access, and trade-cost analysis</li><li>Agricultural and food systems policy analysis</li><li>Policy reviews and briefs drawing on comparative country lessons</li></ul></details>
@@ -590,7 +594,6 @@ label{font-family:var(--display);font-size:15px}
       <article class="svc">
         <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h12l4 4v12H4z"/><path d="M8 10h8M8 14h8M8 18h5"/></svg></div>
         <h3>Research, writing, and proposal support</h3>
-        <p class="for">For think tanks, consulting firms, and research teams preparing reports or funded assignments.</p>
         <p>Bring rigorous research and clear writing into your report, brief, or proposal when you need it.</p>
         <details><summary>What this includes</summary><ul>
           <li>Evidence synthesis and literature reviews</li><li>Policy briefs and reports for decision-makers</li><li>Technical sections for funding proposals</li><li>Research methodology design</li><li>Translating technical findings for public audiences</li></ul></details>
@@ -606,17 +609,15 @@ label{font-family:var(--display);font-size:15px}
       <div>
         <p class="kicker">A good place to start</p>
         <h2>Policy and program review</h2>
-        <p style="margin-top:20px">A focused review for an organization developing or running a policy or program. It puts independent eyes on your design before you commission a full evaluation, and it is the fastest way to find out whether we work well together.</p>
+        <p style="margin-top:20px">Independent eyes on your policy or program before you commission a full evaluation.</p>
         <a class="btn btn-gold" style="margin-top:12px" href="#contact" data-prefill="Policy and program review">Request a review</a>
       </div>
       <div>
         <ol class="steps">
-          <li>I read your policy or program documents.</li>
-          <li>I test the theory of change and the logic of the intervention.</li>
-          <li>I flag weak indicators and measurement gaps.</li>
-          <li>I examine the implementation assumptions and the risks they carry.</li>
-          <li>You get a short written assessment with practical recommendations.</li>
-          <li>We talk the findings through in a working session.</li>
+          <li>I read your documents.</li>
+          <li>I test the logic and the indicators.</li>
+          <li>You get a short written assessment.</li>
+          <li>We talk it through together.</li>
         </ol>
         <p class="small">Scope and fee are agreed in writing before any work begins.</p>
       </div>
@@ -629,7 +630,7 @@ label{font-family:var(--display);font-size:15px}
     <div class="sec-head">
       <p class="kicker">Selected work</p>
       <h2>Where the judgment comes from</h2>
-      <p>Doctoral research, policy fellowships, and earlier roles, from a state extension service to a national fertilizer program, a UN fellowship, and a USAID evaluation.</p>
+      
     </div>
 
     <article class="case">
@@ -638,8 +639,8 @@ label{font-family:var(--display);font-size:15px}
         <h3>Evaluating a $16.6M USAID trade project</h3>
         <div class="case-body">
           <div>
-            <p>I evaluated USAID's NEXTT trade project along the Lagos, Kano, and Jibiya corridor, building the framework, methodology, and dataset from scratch because none existed.</p>
-            <p>The process evaluation, grounded in a theory of change, was paired with trade-cost and export analysis and interviews across government, logistics, and trade. It surfaced the Aid-for-Trade Paradox: aid improved export performance while trade costs rose, as governance and informal costs absorbed the gains.</p>
+            <p>I evaluated USAID&rsquo;s NEXTT project on the Lagos-Kano-Jibiya corridor, building the framework and dataset from scratch. I found the Aid-for-Trade Paradox. Exports rose, but so did trade costs, as weak governance and informal payments absorbed the gains.</p>
+            
           </div>
           <ul class="facts">
             <li><b>$16.6M</b>bilateral trade initiative evaluated</li>
@@ -655,12 +656,11 @@ label{font-family:var(--display);font-size:15px}
         <h3>The UN in fragile states, from Liberia to Iraq</h3>
         <div class="case-body">
           <div>
-            <p>As a fellow of the United Nations Association of the National Capital Area, I studied how funding structures, Security Council politics, and great-power rivalry shape what the UN can achieve.</p>
-            <p>My comparison of the UN missions in Liberia and Iraq traced how Liberia&rsquo;s gains faded once the mission withdrew, because aid-funded jobs and spending had masked weak institutions. It is the same pattern my doctoral research later found in aid for trade.</p>
+            <p>I studied how money and politics shape what UN missions achieve. Comparing Liberia and Iraq, I traced how Liberia&rsquo;s gains faded once the mission left, the same pattern I later found in aid for trade.</p>
+            
           </div>
           <ul class="facts">
             <li><b>2</b>country missions compared, Liberia and Iraq</li>
-            <li><b>34</b>graduate fellows in the 2021 cohort</li>
           </ul>
         </div>
       </div>
@@ -672,8 +672,8 @@ label{font-family:var(--display);font-size:15px}
         <h3>A digital agriculture platform, from workshop to prototype</h3>
         <div class="case-body">
           <div>
-            <p>As business analyst and then product owner, I shaped a platform with a global technology partner covering farm inputs, market access, finance, and agronomic advice. I ran design-thinking workshops with farmers, extension agents, and officials, turned what they told me into requirements, and presented the working prototype to senior government.</p>
-            <p>I also supported a bundled-input program which delivered subsidized seed, fertilizer, and insecticide through one-stop shops across Bauchi, Kaduna, Kano, and other states.</p>
+            <p>As business analyst, then product owner, I shaped a digital platform for farmers with a global technology partner, from design workshops to a prototype presented to senior government. I also supported a program delivering subsidized inputs across five-plus states.</p>
+            
           </div>
           <ul class="facts">
             <li><b>2 roles</b>business analyst, then product owner</li>
@@ -690,8 +690,8 @@ label{font-family:var(--display);font-size:15px}
         <h3>Moving fertilizer at national scale</h3>
         <div class="case-body">
           <div>
-            <p>I led a ten-person team moving urea from production sites in Port Harcourt to blending plants across northern Nigeria. I ran the real-time GPS control room, tracking hundreds of vehicles, and worked with government agencies and security services on incident response.</p>
-            <p>The communication protocols I built for incidents became the program's standard.</p>
+            <p>I led a ten-person team and ran a GPS control room tracking hundreds of trucks moving fertilizer across northern Nigeria. My incident protocols became the program standard.</p>
+            
           </div>
           <ul class="facts">
             <li><b>Hundreds</b>of vehicles tracked in real time</li>
@@ -707,7 +707,7 @@ label{font-family:var(--display);font-size:15px}
         <h3>Extension work with smallholder farmers</h3>
         <div class="case-body">
           <div>
-            <p>I trained smallholder farmers through farm visits, technical advice, and field demonstrations, connected them with inputs, and designed community training plans. This is where the last mile stopped being an idea and became the work.</p>
+            <p>I trained over 500 smallholder farmers. This is where the last mile stopped being an idea and became the work.</p>
           </div>
           <ul class="facts">
             <li><b>500+</b>farmers trained in improved practices</li>
@@ -727,12 +727,12 @@ label{font-family:var(--display);font-size:15px}
     <div>
       <p class="kicker">About</p>
       <h2>I have stood in the field and sat at the policy table</h2>
-      <p>I am Nafeesat Rabiu-Adebayo, founder of Bridge Strategy Consulting, a political economist and development strategist. My work focuses on aid, trade, and development policy, with food systems as the field I know best from study and practice. It runs from training smallholder farmers and supervising a national fertilizer program to evaluating a USAID trade initiative and writing on development and global governance.</p>
-      <p>I was educated across three continents, in Nigeria, the United States, and the United Kingdom, earning four degrees in agriculture, global affairs, and international development. I completed my PhD a year ahead of my cohort. PMP, PMI-ACP, and AWS certifications sit alongside executive training from Wharton, the World Bank, and the IMF.</p>
-      <p>That range is the point. I can translate between the field and the policy table, which is exactly where most programs lose their way.</p>
+      <p>I am Nafeesat Rabiu-Adebayo, a political economist and development strategist and the founder of Bridge Strategy Consulting. I work on aid, trade, and development policy, with food systems as the field I know best.</p>
+      <p>I studied on three continents, earning four degrees in agriculture, global affairs, and development, and finished my PhD a year early. I move easily between the field and the policy table, which is where most programs lose their way.</p>
+      
       <h3 style="font-size:clamp(24px,2.3vw,30px);margin:38px 0 14px">Why I do this</h3>
-      <p>I believe, with Amartya Sen, that development is the expansion of the real freedoms people enjoy, the freedom to eat well, to learn, to stay healthy, and to live the lives they value. Food, health, education, security, and decent work are among the most basic of those freedoms, and each is a means to that larger end. I cannot accept people living in poverty when the paths out of it are known.</p>
-      <p>Those paths have been walked before. India&rsquo;s Green Revolution ended its famines. China invested in the education and health of its young people and lifted hundreds of millions out of poverty. The East Asian economies built their own industries and then turned outward, moving within a generation from receiving aid to giving it. Each did it in its own way, and that is the lesson I carry into every assignment. Development fails when general solutions are applied to local problems, so I start with the context and shape the response to fit it.</p>
+      <p>I believe, with Amartya Sen, that development means expanding the freedoms people enjoy, the freedom to eat well, to learn, to stay healthy, and to live the lives they value. India, China, and the East Asian economies each found their own way out of poverty. General solutions fail local problems, so I always start with the context.</p>
+      
     </div>
   </div>
   <div class="wrap" style="margin-top:64px">
@@ -753,7 +753,7 @@ label{font-family:var(--display);font-size:15px}
     <div class="sec-head">
       <p class="kicker">Point of view</p>
       <h2>What I argue</h2>
-      <p>The positions my work is built on, applied to the questions development faces right now.</p>
+      
     </div>
     <div class="claims">
       <div class="claim"><h3>Development is decided in the last mile, where institutions meet households.</h3><p>Research, finance, and policy set the conditions for progress. Implementation decides how much of it reaches the people it was meant for.</p></div>
@@ -776,23 +776,19 @@ label{font-family:var(--display);font-size:15px}
     <div class="sec-head">
       <p class="kicker">Writing and public work</p>
       <h2>Beyond the practice</h2>
-      <p>The same instinct, applied in public: make the hidden logic of systems visible to the people who live inside them.</p>
+      <p>What I make outside client work.</p>
     </div>
     <div class="beyond-grid">
       <a class="tile game" href="https://nowyouhavelanded.com" target="_blank" rel="noopener">
-        <span class="what">Games I designed</span>
-        <h3>Now You Have Landed</h3>
-        <p>A browser game about the first months of migration, built from real stories sent in by players. Every choice moves four meters, and the family on the phone has opinions about all of them.</p>
-        <div class="game-card" aria-hidden="true">
-          <div class="meters">
-            <div>Cash<i style="--v:38%"></i></div><div>Peace<i style="--v:72%"></i></div><div>Home<i style="--v:60%"></i></div><div>Future<i style="--v:45%"></i></div>
-          </div>
-          <q>Mummy: "Since you are abroad now, the family has put you down for ₦200,000."</q>
-        </div>
-        <p>It turns remittance pressure, debt, and the cost of starting over into decisions people can feel, the same last-mile thinking applied to migration.</p>
-        <p>A second game, <em>Wahala Week</em>, gives players one week of everyday life in Lagos, Abuja, Kano, Houston, or London, balancing cash, energy, and family pressure. Everyone faces the same new week each day.</p>
-        <p>The third, <em>Qul</em>, is a speaking game for people who read Arabic but want to speak it. Players spend 30 days in Madinah building their own sentences in Fusha and saying them out loud, guided by Jamila, a cocky camel who speaks in my voice.</p>
-        <span class="go">Play all three free at nowyouhavelanded.com</span>
+        <span class="what">Games I made</span>
+        <h3>Games by Nafeezie</h3>
+        <p>I made these games to pour out my thoughts and imaginations. Each one began as a meditation. I built Qul for myself, to learn to speak Arabic.</p>
+        <ul class="glist">
+          <li><span class="gi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 13.5l19-6.5-6.5 13-3-5.5z"/><path d="M12 14.5l9.5-7.5"/></svg></span><b>Now You Have Landed</b><span>Your first 30 days abroad</span></li>
+          <li><span class="gi" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><circle cx="12" cy="15" r="1.6"/></svg></span><b>Wahala Week</b><span>Survive one week, a new one every day</span></li>
+          <li><span class="gi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M9 10.5h6"/></svg></span><b>Qul</b><span>Learn to speak Arabic with Jamila the camel</span></li>
+        </ul>
+        <span class="go">Play free at nowyouhavelanded.com</span>
       </a>
       <a class="tile" href="https://www.youtube.com/@smallthingsbigmeaning" target="_blank" rel="noopener">
         <span class="what">YouTube</span>
