@@ -389,6 +389,25 @@ h3,h4{letter-spacing:-.015em;font-weight:650}
 .mile .kicker{color:var(--saffron-2)}
 .mile-lead{font-family:var(--display);font-weight:500;letter-spacing:-.015em;line-height:1.25}
 .corridor{background:var(--indigo-2);border-radius:18px}
+.thread .path{list-style:none;margin:0;padding:0 0 0 30px;position:relative}
+.thread .path::before{content:"";position:absolute;left:8px;top:8px;bottom:14px;border-left:2px dashed rgba(247,246,240,.35)}
+.thread .path li{position:relative;padding:0 0 18px;display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:baseline}
+.thread .path li::before{content:"";position:absolute;left:-29px;top:5px;width:16px;height:16px;border-radius:50%;box-sizing:border-box}
+.thread .path li.study::before{border:2px solid rgba(247,246,240,.7);background:var(--indigo-2)}
+.thread .path li.job::before{background:var(--saffron);border:2px solid var(--saffron)}
+.thread .path li.end::before{background:var(--saffron);border:4px solid var(--indigo-2);box-shadow:0 0 0 2px var(--saffron);width:18px;height:18px;left:-30px}
+.thread .path i{grid-column:1/-1;font-style:normal;font-family:var(--display);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--saffron-2)}
+.thread .path b{font-family:var(--display);font-size:17px;font-weight:650;color:var(--on-dark);line-height:1.2}
+.thread .path li.study b{font-weight:500;color:var(--on-dark-2)}
+.thread .path span{grid-column:1;font-size:14.5px;color:var(--on-dark-2);line-height:1.35}
+.thread .path em{grid-row:2;grid-column:2;align-self:start;font-style:normal;font-family:var(--display);font-size:12px;font-weight:600;color:var(--indigo);background:var(--saffron);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.thread .path li.job:not(:has(i)) em{grid-row:1}
+.thread .path li.end{padding-bottom:4px}
+.thread .path li.end b{color:var(--saffron)}
+.thread .legend{margin:16px 0 0;font-size:13px;color:var(--on-dark-2);display:flex;align-items:center;gap:8px}
+.thread .legend span{display:inline-block;width:12px;height:12px;border-radius:50%}
+.thread .legend .k-study{border:2px solid rgba(247,246,240,.7)}
+.thread .legend .k-job{background:var(--saffron);margin-left:10px}
 .cstop::after{background:var(--indigo-2)}
 .cstop b{font-family:var(--display);font-weight:650}
 .break{border-top:3px solid var(--saffron)}
@@ -551,15 +570,23 @@ label{font-family:var(--display);font-size:15px}
         <p class="kicker">The problem I work on</p>
         <h2>The last mile</h2>
         <p class="mile-lead">Too many policies and programs are designed far from the people they serve, and they discover too late that the plan never fit real life.</p>
-        <p>I have seen that distance from many sides, as an extension officer, on a national fertilizer program, in a technology partnership, and as an evaluator of aid.</p>
+        <p>I have seen that distance from many sides, first in the field, then in delivery and technology, and finally in the politics and evaluation of aid. My studies followed the same road, from how farming works to how aid and power shape what reaches the farm.</p>
         
       </div>
-      <aside class="corridor" aria-label="The corridor my doctoral research followed">
-        <h3>The corridor I followed</h3>
-        <p class="note">Aid enters this route at one end, and farms sit along the whole of it.</p>
-        <div class="cstop"><b>Lagos</b><span>Atlantic ports, where imported inputs arrive and exports leave</span></div>
-        <div class="cstop"><b>Kano</b><span>The northern commercial hub, where produce is gathered and traded</span></div>
-        <div class="cstop"><b>Jibiya</b><span>The crossing into Niger Republic, where formal and informal trade meet</span></div>
+      <aside class="corridor thread" aria-label="How my education and work connect">
+        <h3>One thread, from the farm to the policy table</h3>
+        <p class="note">Each stop showed me one of the four places where programs break.</p>
+        <ol class="path">
+          <li class="study"><b>BSc Agriculture</b><span>How farming actually works</span></li>
+          <li class="job"><i>2014 to 2017</i><b>Extension officer</b><span>With farmers, where programs land</span><em>Capability</em></li>
+          <li class="study"><b>MSc Agricultural Extension</b><span>Digital transformation and sustainable rural development</span></li>
+          <li class="job"><i>2017 to 2018</i><b>National fertilizer program</b><span>Delivery at scale</span><em>Delivery</em></li>
+          <li class="job"><i>2018 to 2019</i><b>Digital agriculture partnership</b><span>Technology meeting farmers</span><em>Design</em></li>
+          <li class="study"><b>MA Global Affairs and Human Security</b><span>The politics above every program</span></li>
+          <li class="job"><i>2022 to 2025</i><b>PhD and aid evaluation</b><span>What donors fund versus what arrives</span><em>Cost</em></li>
+          <li class="end"><i>Today</i><b>Bridge Strategy Consulting</b><span>All four, in one review</span></li>
+        </ol>
+        <p class="legend"><span class="k-study"></span>Study <span class="k-job"></span>Work</p>
       </aside>
     </div>
     <div class="breaks">
