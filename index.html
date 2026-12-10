@@ -327,8 +327,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 }
 /* ================= 2026-12 redesign: forest, saffron, adire ================= */
 :root{
-  --forest:#12352A; --forest-2:#1A4636; --moss:#2D6B4E; --saffron:#E8A93A; --saffron-2:#F2C063;
-  --indigo:#1F2A5A; --indigo-2:#2A3870; --paper:#F7F6F0; --sand:#ECE6D4; --ink:#10201A; --body:#22302A; --muted:#5B6660;
+  --forest:#12352A; --forest-2:#1A4636; --moss:#2D6B4E; --saffron:#CFA052; --saffron-2:#E2BE7E;
+  --indigo:#0C241C; --indigo-2:#1A4334; --paper:#F7F6F0; --sand:#ECE6D4; --ink:#10201A; --body:#22302A; --muted:#5B6660;
   --line:#D9D5C6; --on-dark:#F7F6F0; --on-dark-2:#C9D3CC;
   --gold:var(--saffron); --gold-mid:var(--saffron); --gold-ink:#8A5A12;
   --paper-2:var(--sand); --mist:var(--sand); --field:var(--forest); --field-2:var(--forest-2);
@@ -374,7 +374,7 @@ h3,h4{letter-spacing:-.015em;font-weight:650}
 .route-labels span{color:var(--on-dark);font-family:var(--display)}
 
 /* credibility band */
-.creds{background:var(--saffron);border-bottom:0}
+.creds{background:var(--sand);border-bottom:1px solid var(--line)}
 .creds .wrap{color:var(--ink);font-family:var(--display);font-size:15px;font-weight:500;padding-top:22px;padding-bottom:22px}
 .creds strong{font-family:var(--display);font-weight:800;font-size:34px;color:var(--forest);letter-spacing:-.03em}
 .creds .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:18px 28px;align-items:start;line-height:1.3}
@@ -605,26 +605,26 @@ label{font-family:var(--display);font-size:15px}
     </div>
     <div class="cycle-wrap">
             <div class="cycle-mini" aria-hidden="true">
-          <svg viewBox="0 0 300 300"><defs><marker id="arw2" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8A83A"/></marker></defs>
-            <circle cx="150" cy="150" r="104" fill="none" stroke="rgba(232,168,58,.45)" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round"/>
-            <path d="M178 50 A104 104 0 0 1 238 96" fill="none" stroke="#E8A83A" stroke-width="2.5" marker-end="url(#arw2)"/>
-            <path d="M254 168 A104 104 0 0 1 222 226" fill="none" stroke="#E8A83A" stroke-width="2.5" marker-end="url(#arw2)"/>
-            <path d="M175 251 A104 104 0 0 1 125 251" fill="none" stroke="#E8A83A" stroke-width="2.5" marker-end="url(#arw2)"/>
-            <path d="M78 226 A104 104 0 0 1 46 168" fill="none" stroke="#E8A83A" stroke-width="2.5" marker-end="url(#arw2)"/>
-            <path d="M62 96 A104 104 0 0 1 122 50" fill="none" stroke="#E8A83A" stroke-width="2.5" marker-end="url(#arw2)"/>
+          <svg viewBox="0 0 300 300"><defs><marker id="arw2" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#CFA052"/></marker></defs>
+            <circle cx="150" cy="150" r="104" fill="none" stroke="rgba(207,160,82,.45)" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round"/>
+            <path d="M178 50 A104 104 0 0 1 238 96" fill="none" stroke="#CFA052" stroke-width="2.5" marker-end="url(#arw2)"/>
+            <path d="M254 168 A104 104 0 0 1 222 226" fill="none" stroke="#CFA052" stroke-width="2.5" marker-end="url(#arw2)"/>
+            <path d="M175 251 A104 104 0 0 1 125 251" fill="none" stroke="#CFA052" stroke-width="2.5" marker-end="url(#arw2)"/>
+            <path d="M78 226 A104 104 0 0 1 46 168" fill="none" stroke="#CFA052" stroke-width="2.5" marker-end="url(#arw2)"/>
+            <path d="M62 96 A104 104 0 0 1 122 50" fill="none" stroke="#CFA052" stroke-width="2.5" marker-end="url(#arw2)"/>
           </svg>
           <span class="m1">1. Politics</span><span class="m2">2. Design</span><span class="m3">3. Delivery</span><span class="m4">4. Cost</span><span class="m5">5. Capability</span>
           <b class="mhub">All five,<br>in one review</b>
         </div>
         <div class="cycle" role="list">
         <svg class="ring" viewBox="0 0 1000 620" preserveAspectRatio="none" aria-hidden="true">
-          <defs><marker id="arw" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8A83A"/></marker></defs>
-          <ellipse cx="500" cy="318" rx="360" ry="232" fill="none" stroke="rgba(232,168,58,.55)" stroke-width="2" stroke-dasharray="3 9" stroke-linecap="round"/>
-          <path d="M640 102 A360 232 0 0 1 820 220" fill="none" stroke="#E8A83A" stroke-width="2.5" marker-end="url(#arw)"/>
-          <path d="M830 430 A360 232 0 0 1 700 520" fill="none" stroke="#E8A83A" stroke-width="2.5" marker-end="url(#arw)"/>
-          <path d="M560 550 A360 232 0 0 1 440 550" fill="none" stroke="#E8A83A" stroke-width="2.5" marker-end="url(#arw)"/>
-          <path d="M300 520 A360 232 0 0 1 170 430" fill="none" stroke="#E8A83A" stroke-width="2.5" marker-end="url(#arw)"/>
-          <path d="M180 220 A360 232 0 0 1 360 102" fill="none" stroke="#E8A83A" stroke-width="2.5" marker-end="url(#arw)"/>
+          <defs><marker id="arw" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#CFA052"/></marker></defs>
+          <ellipse cx="500" cy="318" rx="360" ry="232" fill="none" stroke="rgba(207,160,82,.55)" stroke-width="2" stroke-dasharray="3 9" stroke-linecap="round"/>
+          <path d="M640 102 A360 232 0 0 1 820 220" fill="none" stroke="#CFA052" stroke-width="2.5" marker-end="url(#arw)"/>
+          <path d="M830 430 A360 232 0 0 1 700 520" fill="none" stroke="#CFA052" stroke-width="2.5" marker-end="url(#arw)"/>
+          <path d="M560 550 A360 232 0 0 1 440 550" fill="none" stroke="#CFA052" stroke-width="2.5" marker-end="url(#arw)"/>
+          <path d="M300 520 A360 232 0 0 1 170 430" fill="none" stroke="#CFA052" stroke-width="2.5" marker-end="url(#arw)"/>
+          <path d="M180 220 A360 232 0 0 1 360 102" fill="none" stroke="#CFA052" stroke-width="2.5" marker-end="url(#arw)"/>
         </svg>
         <div class="hub"><b>Bridge Strategy Consulting</b><span>All five, in one review</span></div>
         <div class="node n1" role="listitem"><h4>Politics</h4><p>Whose interests decide what gets funded?</p><small>MA Global Affairs and Human Security, UN Association fellowship</small></div>
